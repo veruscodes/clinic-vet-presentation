@@ -74,4 +74,3 @@ Outros acessos demo:
 
 Este repositório publico contem apenas a apresentacao visual do projeto.
 
-O codigo-fonte completo permanece em repositorio privado para protecao da implementacao.
